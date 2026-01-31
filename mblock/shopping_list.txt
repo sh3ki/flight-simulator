@@ -1,0 +1,91 @@
+SHOPPING LIST FOR ESP32 FLIGHT SIMULATOR CONTROLLER
+=====================================================
+
+REQUIRED COMPONENTS:
+-------------------
+
+1. ESP32 Development Board
+   - Quantity: 1
+   - Model: ESP32-WROOM-32 or ESP32 DevKit V1
+   - Price: ~$5-10
+   - Where: Amazon, AliExpress, local electronics store
+
+2. Push Buttons (Tactile Switches)
+   - Quantity: 8
+   - Type: 6mm x 6mm tactile push buttons (or larger for easier pressing)
+   - Color: Any (or colored caps for identification)
+   - Price: ~$2-5 for pack of 20
+   - Where: Amazon, AliExpress, electronics store
+
+3. Resistors (10kΩ)
+   - Quantity: 8 (but buy a pack)
+   - Value: 10,000 Ohm (10kΩ)
+   - Note: Code uses internal pull-ups, so these are optional backup
+   - Price: ~$2 for pack of 100
+   - Where: Any electronics store
+
+4. Breadboard
+   - Quantity: 1
+   - Size: Standard 830 points (or 400 points minimum)
+   - Price: ~$3-5
+   - Where: Amazon, AliExpress, electronics store
+
+5. Jumper Wires
+   - Male-to-Male: 20 pieces
+   - Male-to-Female: 10 pieces (optional)
+   - Various colors for easy identification
+   - Price: ~$3-5 for assorted pack
+   - Where: Amazon, AliExpress, electronics store
+
+6. USB Cable
+   - Type: Micro-USB or USB-C (depending on ESP32 model)
+   - Length: 1-2 meters
+   - For programming and power
+   - Price: ~$2-5
+   - Where: You might already have one!
+
+OPTIONAL BUT RECOMMENDED:
+------------------------
+
+7. Button Caps
+   - Colorful caps for tactile buttons
+   - Makes pressing easier and looks better
+   - Price: ~$3-5
+   - Where: Amazon, AliExpress
+
+8. USB Power Bank
+   - For portable operation (no computer needed)
+   - Any 5V power bank works
+   - You probably already have one!
+
+9. Project Enclosure Box
+   - To house everything permanently
+   - Size: ~15cm x 10cm x 5cm
+   - Can drill holes for buttons
+   - Price: ~$5-10
+   - Where: Amazon, hardware store
+
+10. Multimeter (for testing)
+    - Helps debug wiring issues
+    - Price: ~$10-20
+    - Where: Hardware store, Amazon
+
+TOTAL ESTIMATED COST: $25-50 USD
+(Excluding optional items and enclosure)
+
+NOTES:
+------
+- Buy from local electronics store if available (faster)
+- AliExpress is cheapest but takes 2-4 weeks shipping
+- Amazon is faster but more expensive
+- Consider buying extra components (buttons fail, wires break)
+- If you already have Arduino kit, you might have most components!
+
+WHERE TO BUY IN PHILIPPINES (if applicable):
+-------------------------------------------
+- Alexan (Metro Manila)
+- Raon Electronics (Manila) 
+- E-Gizmo
+- CircuitHub PH
+- TechShop PH
+- Lazada/Shopee (search "ESP32 kit")
